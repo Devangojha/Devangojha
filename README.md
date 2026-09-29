@@ -1,5 +1,5 @@
 # 💫 About Me:
-💼 I am currently working for my own growth! I'm a student/self-taught developer focusing on [Language, e.g., HTML, CSS and Python ].<br><br>🤝 I am looking to collaborate on simple open-source projects or "Build-in-Public" initiatives. I’d love to help with documentation or basic bug fixes to learn the ropes of GitHub.<br><br>💬 Ask me about my journey into tech, the project I just finished, or my favorite learning resources like [Visual studio code & GitHub].<br><br>🌱 I’m currently learning how to use Git/GitHub and mastering [ e.g., JavaScript].
+💼 I am currently working for my own growth! I'm a student/self-taught developer focusing on [Language, e.g., HTML, CSS, Javascript, bootstrap, react, node.js, express.js & mongodb. I am looking to collaborate on simple open-source projects or "Build-in-Public" initiatives. I’d love to help with documentation or basic bug fixes to learn the ropes of GitHub.<br><br>💬 Ask me about my journey into tech, the project I just finished, or my favorite learning resources like [Visual studio code & GitHub].<br><br>🌱 I’m currently learning how to use Git/GitHub and mastering [ e.g., JavaScript].
 
 
 ## 🌐 Socials:
